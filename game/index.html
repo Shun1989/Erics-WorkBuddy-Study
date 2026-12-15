@@ -14,7 +14,7 @@
     <style>
 :root {
   --ink: #17202a;
-  --muted: #64707d;
+  --muted: #505d6b;
   --night: #101d2c;
   --night-soft: #1b3046;
   --paper: #f4efe3;
@@ -48,7 +48,7 @@ body {
 button, input, textarea, select { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
-  outline: 3px solid rgba(40, 117, 104, 0.38);
+  outline: 3px solid var(--jade);
   outline-offset: 3px;
 }
 button:disabled { cursor: not-allowed; opacity: 0.48; }
@@ -64,6 +64,7 @@ button:disabled { cursor: not-allowed; opacity: 0.48; }
   border-bottom: 1px solid rgba(255,255,255,.12);
 }
 .brand { display: inline-flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; width: fit-content; }
+.site-header :focus-visible { outline-color: #f1c474; }
 .brand-mark, .reward-symbol {
   display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 auto;
   border: 1px solid currentColor; border-radius: 50%; color: #f1c474;
@@ -105,7 +106,7 @@ h3 { line-height: 1.35; }
 .world-law li { counter-increment: law; display: grid; grid-template-columns: 38px 1fr; gap: 12px; padding: 18px 0; border-top: 1px solid rgba(255,255,255,.12); }
 .world-law li::before { content: counter(law, decimal-leading-zero); color: #f1c474; font: 14px/1.5 system-ui,sans-serif; }
 .world-law strong, .world-law span { display: block; }
-.world-law span { margin-top: 5px; color: #bac6cf; font: 13px/1.5 system-ui,sans-serif; }
+.world-law span { grid-column: 2; margin-top: 5px; color: #bac6cf; font: 13px/1.5 system-ui,sans-serif; }
 
 .section-nav { display: flex; gap: 8px; overflow-x: auto; padding: 12px; background: rgba(255,253,248,.72); border: 1px solid var(--line); }
 .nav-tab { flex: 1 0 auto; min-width: 130px; padding: 14px 18px; border: 0; color: var(--muted); background: transparent; cursor: pointer; }
@@ -140,7 +141,7 @@ h3 { line-height: 1.35; }
 .archive-card > span, .archive-card time, .collection-card small { color: var(--cinnabar); font: 12px/1.4 system-ui,sans-serif; letter-spacing: .07em; }
 .archive-card h3 { margin: 16px 0 12px; }
 .archive-card p { color: var(--muted); line-height: 1.7; }
-.collection-card { display: flex; gap: 20px; filter: grayscale(.9); opacity: .62; }
+.collection-card { display: flex; gap: 20px; filter: grayscale(.9); }
 .collection-card.unlocked { filter: none; opacity: 1; border-color: rgba(40,117,104,.35); }
 .reward-symbol { color: var(--gold); font-weight: 700; }
 .collection-card h3 { margin: 6px 0 9px; }
